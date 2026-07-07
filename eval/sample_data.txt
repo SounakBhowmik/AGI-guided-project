@@ -1,0 +1,5 @@
+furnace readings (celsius), one per line
+812
+790
+845
+803
